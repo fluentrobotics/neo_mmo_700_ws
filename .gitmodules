@@ -58,3 +58,6 @@
 	path = src/ros2-mocap_optitrack
 	url = git@github.com:fluentrobotics/ros2-mocap_optitrack
 	branch = fluent/elephant-params
+[submodule "src/neo_dashboard"]
+	path = src/neo_dashboard
+	url = git@github.com:elvout/neo_dashboard
