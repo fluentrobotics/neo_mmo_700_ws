@@ -37,3 +37,5 @@ launch:
           value: vg10
         - name: launch_rviz
           value: "false"
+  - include:
+      file: $(find-pkg-share neo_dashboard)/launch/dashboard.launch.yaml
