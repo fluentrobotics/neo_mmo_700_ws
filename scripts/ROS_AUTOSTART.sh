@@ -8,7 +8,7 @@ source "$workspace_root/install/setup.bash"
 
 ros2 launch neo_mpo_700-2 bringup.launch.py \
     imu_enable:=False \
-    d435_enale:=False \
+    d435_enable:=False \
     disable_scanners:=True \
     arm_type:=ur10e \
     use_ur_dc:=True \
