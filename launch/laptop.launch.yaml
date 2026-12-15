@@ -38,4 +38,9 @@ launch:
         - name: launch_rviz
           value: "false"
   - include:
+      file: $(find-pkg-share neo_teleop2)/launch/teleop.launch.py
+      arg:
+        - name: gamepad
+          value: nintendo_hac013
+  - include:
       file: $(find-pkg-share neo_dashboard)/launch/dashboard.launch.yaml
